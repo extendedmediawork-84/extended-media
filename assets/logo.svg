@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="Extended Media">
+  <defs>
+    <linearGradient id="emGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f5c33"/>
+      <stop offset="100%" stop-color="#d4a017"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4,6)">
+    <rect x="0" y="0" width="52" height="52" rx="13" fill="url(#emGrad)"/>
+    <rect x="13" y="14" width="6" height="24" rx="3" fill="#ffffff"/>
+    <rect x="13" y="14" width="20" height="6" rx="3" fill="#ffffff"/>
+    <rect x="13" y="23" width="15" height="6" rx="3" fill="#ffffff"/>
+    <rect x="13" y="32" width="20" height="6" rx="3" fill="#ffffff"/>
+    <path d="M36 12 C44 16 46 24 42 30 C38 24 36 18 36 12 Z" fill="#d4a017"/>
+  </g>
+  <text x="66" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif"
+        font-size="21" font-weight="800" fill="#14361f">Extended</text>
+  <text x="66" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif"
+        font-size="21" font-weight="800" fill="#1f5c33">Media</text>
+</svg>
